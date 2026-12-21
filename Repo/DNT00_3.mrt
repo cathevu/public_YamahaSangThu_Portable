@@ -6,7 +6,7 @@
     <DataSources isList="true" count="3">
       <Table0 Ref="2" type="DataTableSource" isKey="true">
         <Alias>Table0</Alias>
-        <Columns isList="true" count="48">
+        <Columns isList="true" count="52">
           <value>Ma_Dvcs,System.String</value>
           <value>Stt_Rec,System.String</value>
           <value>Ma_Ct,System.String</value>
@@ -16,11 +16,10 @@
           <value>Ngay_Lct,System.DateTime</value>
           <value>Gio_NX,System.String</value>
           <value>So_Ct,System.String</value>
-          <value>So_DNCP,System.String</value>
           <value>Ma_LOA,System.String</value>
           <value>Ma_TTCP_H,System.String</value>
           <value>Ma_Hs_H,System.String</value>
-          <value>Ma_ChucVu,System.String</value>
+          <value>Ma_ChucVu_H,System.String</value>
           <value>Ma_BP_H,System.String</value>
           <value>Ma_Kh,System.String</value>
           <value>Ong_Ba,System.String</value>
@@ -32,9 +31,14 @@
           <value>T_Tien_Nt,System.Decimal</value>
           <value>Ma_Nt,System.String</value>
           <value>Ty_Gia,System.Decimal</value>
+          <value>Ngay_1,System.DateTime</value>
+          <value>Ngay_2,System.DateTime</value>
+          <value>Ma_TP,System.String</value>
+          <value>Ma_Xa,System.String</value>
           <value>Lenh_RO,System.String</value>
           <value>Lenh_PO,System.String</value>
           <value>Lenh_So,System.String</value>
+          <value>Is_Chuyen_Khoan,System.Decimal</value>
           <value>NonVat,System.Decimal</value>
           <value>User_ID_Duyet,System.Decimal</value>
           <value>So_Ngay_Duyet,System.Decimal</value>
@@ -43,7 +47,7 @@
           <value>Ten_LOA,System.String</value>
           <value>Ten_Kh,System.String</value>
           <value>Ten_Hs_H,System.String</value>
-          <value>Ten_ChucVu,System.String</value>
+          <value>Ten_ChucVu_H,System.String</value>
           <value>Mau_In,System.String</value>
           <value>M_Title,System.String</value>
           <value>Bang_Chu,System.String</value>
@@ -62,7 +66,7 @@
       </Table0>
       <Table1 Ref="3" type="DataTableSource" isKey="true">
         <Alias>Table1</Alias>
-        <Columns isList="true" count="63">
+        <Columns isList="true" count="57">
           <value>Stt,System.Int64</value>
           <value>Ma_Dvcs,System.String</value>
           <value>Stt_Rec,System.String</value>
@@ -72,19 +76,13 @@
           <value>Ma_Post,System.String</value>
           <value>Ngay_Ct,System.DateTime</value>
           <value>So_Ct,System.String</value>
-          <value>TK_i,System.String</value>
-          <value>So_Khung,System.String</value>
           <value>Dien_Giaii,System.String</value>
+          <value>STK_NH_I,System.String</value>
+          <value>Tk_I,System.String</value>
           <value>Ma_TT,System.String</value>
           <value>Tien_Truoc_Thue,System.Decimal</value>
           <value>Thue_Nt,System.Decimal</value>
           <value>Tien_Nt,System.Decimal</value>
-          <value>HT_TT,System.String</value>
-          <value>Nguoi_Nhan_TT,System.String</value>
-          <value>STK_TT,System.String</value>
-          <value>Ngan_HangTT,System.String</value>
-          <value>Phai_TT,System.Decimal</value>
-          <value>Da_TT,System.Decimal</value>
           <value>Ma_Kh_I,System.String</value>
           <value>Ma_Vv_I,System.String</value>
           <value>Ma_Phi_I,System.String</value>
@@ -113,6 +111,7 @@
           <value>Tien_Thu_Kh,System.Decimal</value>
           <value>Tien_Da_DN,System.Decimal</value>
           <value>Tien_Con_No,System.Decimal</value>
+          <value>Is_Chon,System.Decimal</value>
           <value>Ten_Tk_I,System.String</value>
           <value>Ten_Kh_I,System.String</value>
           <value>Ten_Vv_I,System.String</value>
@@ -125,7 +124,6 @@
           <value>Ma_Kx,System.String</value>
           <value>Ten_Kx,System.String</value>
           <value>Ngay_Mua_xe,System.DateTime</value>
-          <value>StrDien_Giai,System.String</value>
         </Columns>
         <Dictionary isRef="1" />
         <Name>Table1</Name>
@@ -133,14 +131,10 @@
       </Table1>
       <Table2 Ref="4" type="DataTableSource" isKey="true">
         <Alias>Table2</Alias>
-        <Columns isList="true" count="17">
+        <Columns isList="true" count="13">
           <value>Stt,System.Int64</value>
-          <value>Stt_Rec0,System.String</value>
-          <value>User_ID_Duyet,System.Decimal</value>
           <value>Ma_Hs,System.String</value>
           <value>Ten_Hs,System.String</value>
-          <value>Ma_BP,System.String</value>
-          <value>Ten_BP,System.String</value>
           <value>Ma_Chucvu,System.String</value>
           <value>Ten_ChucVu,System.String</value>
           <value>Agree,System.Decimal</value>
@@ -296,7 +290,7 @@
               <Name>Text11</Name>
               <Page isRef="5" />
               <Parent isRef="6" />
-              <Text>{Table0.Ten_ChucVu}</Text>
+              <Text>{Table0.Ten_ChucVu_H}</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
               <Type>Expression</Type>
@@ -844,7 +838,7 @@
               <Name>Text3</Name>
               <Page isRef="5" />
               <Parent isRef="64" />
-              <Text>{Table1.StrDien_Giai}</Text>
+              <Text>{Table1.Dien_Giaii}</Text>
               <TextBrush>Black</TextBrush>
               <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
               <TextQuality>Wysiwyg</TextQuality>
@@ -2899,10 +2893,10 @@
     <value>Stimulsoft.Report.Dll</value>
   </ReferencedAssemblies>
   <ReportAlias>Report</ReportAlias>
-  <ReportChanged>12/12/2025 5:02:14 PM</ReportChanged>
+  <ReportChanged>12/11/2026 3:33:33 PM</ReportChanged>
   <ReportCreated>1/11/2017 3:48:09 PM</ReportCreated>
-  <ReportFile>D:\1.CongViec\1.Cybersoft\1.Winform\1.BanGolive\2.FolderPhanMem\ADF_2025\Repo\DNT00_3.mrt</ReportFile>
-  <ReportGuid>1639cf347ea8472382bee56602b01728</ReportGuid>
+  <ReportFile>D:\WORK\Cyber_9.0\CyberAppGoldenR3_Xm_SangThu\Repo\DNT00_3.mrt</ReportFile>
+  <ReportGuid>b5b717ad7f494cebab86c7b66459f807</ReportGuid>
   <ReportImage isNull="true" />
   <ReportName>Report</ReportName>
   <ReportUnit>Inches</ReportUnit>
